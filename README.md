@@ -1,7 +1,7 @@
 # TWSH - Tools-Widgets-Services Hub
 A centralized hub for free online tools, widgets, and services to make your menial, monotonous tasks take less time and stress.
 
-# [MEH: Monthly Everyday Habits](https://robert-z-lehr.github.io/TWSH/)
+# [MEH: Monthly Everyday Habits](./MEH_v04.html)
 
 ## Think of all the hours spent on:
 a simple, repetitive task because you didn't have or know about the right tools. The purpose of TWSH is to solve this for you by providing a reviewed collection of tools, widgets, and services considered safe and used across all fields.
